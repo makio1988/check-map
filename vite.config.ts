@@ -4,7 +4,7 @@ import { resolve } from 'path';
 import { VitePWA } from 'vite-plugin-pwa';
 
 export default defineConfig({
-  base: '/check-map-app/', // GitHub Pages用パス
+  base: '/check-map/', // GitHub Pages用パス
   plugins: [
     react(),
     VitePWA({
